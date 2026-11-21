@@ -197,17 +197,18 @@
       <div class="head"><h3>CVS Health, Software Engineer Co-op</h3><span class="when">Aug 2026 to present</span></div>
       <p class="meta">Java, Spring Boot, MongoDB, AWS</p>
       <ul>
-        <li>Migrated two legacy MarkLogic XQuery batch extracts to Java 21 plugins on Aetna's MongoDB bulk extract framework, moving all filtering into aggregation pipelines. The PlanDocs extract now runs hourly instead of daily.</li>
-        <li>Migrated a Medicare benefits egress to a Spring Boot 4 XML REST microservice on AWS ECS. A Resilience4j circuit breaker and retry make database outages return 503 instead of a misleading 404.</li>
+        <li>Migrated two legacy MarkLogic XQuery batch extracts to Java 21 plugins on Aetna's MongoDB bulk extract framework, moving all filtering into aggregation pipelines.</li>
+        <li>Rebuilt a legacy Medicare benefits API as a Spring Boot 4 microservice on AWS ECS that finds a member's current plan benefits in 3 MongoDB lookups and returns clear errors when the database is unavailable.</li>
         <li>Built a Spring Boot service with two JSON POST APIs for employee and clinical license data. Each request resolves in one batched MongoDB <code>$in</code> query, secured with JWT validation and IAM-based database authentication.</li>
       </ul>
     </article>
     <article class="entry">
       <div class="head"><h3>CVS Health, Software Engineer Intern</h3><span class="when">May to Aug 2026</span></div>
-      <p class="meta">Python, FastAPI, Azure OpenAI, MongoDB</p>
+      <p class="meta">Python, FastAPI, Flask, Azure OpenAI, MongoDB</p>
       <ul>
-        <li>Built a chatbot backend over a catalog of 3,300+ APIs. Regex routing sends each question to one of 13 intents and a fixed query handler, so Azure OpenAI only writes answers from retrieved data.</li>
-        <li>Built a validator that splits 200+ page HealthRules Payer release notes by ticket and maps each change to the services it affects. Hybrid retrieval raised exact-ticket accuracy from 62% to 100%.</li>
+        <li>Built the backend for an internal chatbot that searches 3,300+ APIs. Questions are routed to fixed query handlers so Azure OpenAI only answers from retrieved data, with allow-list checks on every reply.</li>
+        <li>Improved an internal AI tool for tracking production releases: hybrid search for ticket and change-number lookups, guardrails against made-up answers, and a flag for emergency releases.</li>
+        <li>Led a production deployment between another team and release management: prepared the change ticket and ran the after-hours release with my lead.</li>
       </ul>
     </article>
     <article class="entry">

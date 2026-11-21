@@ -21,8 +21,8 @@ Theme: a normal portfolio with a light MapleStory and Wizard101 touch. Plain sec
 
 ## Experience
 
-**CVS Health**, Software Engineer Co-op (Aug 2026 to present): MarkLogic XQuery extracts to Java 21 plugins (PlanDocs daily to hourly); Medicare egress as Spring Boot 4 service on ECS with Resilience4j (503 instead of 404); Spring Boot license service with batched `$in` query, JWT, IAM auth.
-**CVS Health**, Software Engineer Intern (May to Aug 2026): chatbot backend over 3,300+ APIs with 13 regex-routed intents; release-notes validator, hybrid retrieval 62% to 100% exact-ticket accuracy.
+**CVS Health**, Software Engineer Co-op (Aug 2026 to present): MarkLogic XQuery extracts to Java 21 plugins, filtering moved into aggregation pipelines; legacy Medicare benefits API rebuilt as a Spring Boot 4 service on ECS (3 MongoDB lookups, clear errors when the database is down); Spring Boot license service with batched `$in` query, JWT, IAM auth.
+**CVS Health**, Software Engineer Intern (May to Aug 2026; Python, FastAPI, Flask, Azure OpenAI, MongoDB): chatbot backend over 3,300+ APIs with fixed query handlers and allow-list checks; improved an internal AI release-tracking tool (hybrid search for ticket and change-number lookups, guardrails, emergency-release flag); led a production deployment between another team and release management (change ticket, after-hours release with my lead).
 **Amazon**, SDE Intern (May to Aug 2024): two Java REST APIs over DynamoDB rule graphs, saving an estimated 1 to 2 hours per test; one passing case per path, one failing case per condition.
 
 ## Projects
