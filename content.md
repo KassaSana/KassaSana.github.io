@@ -1,51 +1,39 @@
 # Portfolio content (source of truth for index.html)
 
 Edit this file first, then mirror changes into `index.html`.
-Lines marked `TODO(kassa)` are for you to write in your own voice.
+Numbers come from the resume. The resume itself is not published on the site.
 
 ## Header
 
 **Kassahun Sanayew** · Gainesville, FL
 Software engineer and M.Eng student at UF. I build storage engines and real-time data systems, and I contribute to open-source database and CUDA libraries.
 
-Resume (resume.pdf, not uploaded yet) · GitHub https://github.com/KassaSana · LinkedIn https://linkedin.com/in/kassahun-sanayew · k.sanayew@ufl.edu
+GitHub https://github.com/KassaSana · LinkedIn https://www.linkedin.com/in/kassahun-sanayew-a39164223/ · k.sanayew@ufl.edu
 
-## Experience
-
-**CVS Health**: Software Engineer Co-op (Aug 2026 – present) · Intern (May – Aug 2026)
-- Migrating XQuery extracts to Java 21 and MongoDB in Aetna's bulk extract framework.
-- Built a catalog chatbot over 8,000+ applications and APIs, and moved its retrieval from semantic-only to hybrid (BM25 + reciprocal rank fusion).
-
-**Amazon**: Software Development Engineer Intern (May – Aug 2024)
-- Built two REST APIs in the LifecyclePromotion service, plus a generator that parses promotion-graph conditions into ASTs and synthesizes minimal satisfying payloads.
-- Cut test-payload prep from 10–20 minutes to seconds; wired AWS AppConfig for live rule updates.
+Theme: a normal portfolio with a light MapleStory and Wizard101 touch. Plain sections (Open source, Experience, Projects, Skills, Education). The game flavor is limited to a sky-blue header with clouds, a small pixel wizard by the name, pixel font on the name and dates, gold buttons, gold check marks on merged work, a green progress bar for the CCCL float128 work, and a grass strip with one slime in the footer. The pixel images are drawn in the page script.
 
 ## Open source (merged)
 
-- NVIDIA/cccl #12253: Enable `__float128` in `cuda::std::ceil`, `floor`, `trunc`, `round`
-- NVIDIA/cccl #12307: Unpin breathe now that 5.1.0 fixes template specialization names
-- duckdb #27852: DISTINCT aggregates share a branch only with a matching ORDER BY
-- datafusion #25807: CLI respects `sql_parser.recursion_limit` when parsing input
-- datafusion #25788: Validate `execution.time_zone` at `SET` time
-- nba_api #695: Add the Celtics 2024 championship to static data
+- NVIDIA stdexec #2383: MSVC miscompilation of `[[msvc::no_unique_address]]`, fixed, regression test added, reported to Microsoft
+- NVIDIA CCCL #12253, #12308, #12398: `__float128` in ten `cuda::std` functions; bit-exact against libquadmath on about 8 million inputs; seven more in review. Docs fix #12307
+- DuckDB #27852: DISTINCT aggregates share a branch only with a matching ORDER BY
+- DataFusion #25788, #25807: validate `execution.time_zone` at `SET` time; CLI respects `sql_parser.recursion_limit`
 
-## Projects (two only)
+## Experience
 
-### durablekv (C++20 · POSIX · no dependencies)
-A crash-safe LSM-tree key-value store with a write-ahead log, SSTables, leveled compaction, and Bloom filters. Once a write returns OK, it survives kill -9.
-Hardest decision: TODO(kassa)
-Chips: Bloom 41K → 2.26M absent-key lookups/s (from README benchmarks) · kill -9 recovery tests · CRC32C everywhere
+**CVS Health**, Software Engineer Co-op (Aug 2026 to present): MarkLogic XQuery extracts to Java 21 plugins (PlanDocs daily to hourly); Medicare egress as Spring Boot 4 service on ECS with Resilience4j (503 instead of 404); Spring Boot license service with batched `$in` query, JWT, IAM auth.
+**CVS Health**, Software Engineer Intern (May to Aug 2026): chatbot backend over 3,300+ APIs with 13 regex-routed intents; release-notes validator, hybrid retrieval 62% to 100% exact-ticket accuracy.
+**Amazon**, SDE Intern (May to Aug 2024): two Java REST APIs over DynamoDB rule graphs, saving an estimated 1 to 2 hours per test; one passing case per path, one failing case per condition.
 
-### ArbSync (Python asyncio · SQLite · React/TS)
-Live L2 order books for Gemini, Coinbase, and Binance with cross-exchange arbitrage detection, SQLite persistence, and a React dashboard.
-Hardest decision: TODO(kassa)
-Chips: 3 exchanges, live · property-based tests (server/tests/test_orderbook_properties.py) · replay regression (server/arb/replay.py)
+## Projects
+
+- Snapback (C++, React, TypeScript, SQLite): wait-free SPSC ring buffer, about 30 ns per push; p99 read latency 5.3 ms to 0.79 µs (about 6,700x)
+- durablekv (C++20, POSIX): crash-safe LSM-tree KV store, kill -9 recovery tests
+- ArbSync (Python asyncio, SQLite, React/TS): live order books for Gemini, Coinbase, Binance with arbitrage detection
+
 Do not add: the old "p99 27µs" (from a retired benchmark) or a coverage % (not verified).
 
 ## Education
 
-Master of Engineering, Computer Engineering · University of Florida · Aug 2025 – Dec 2026
-B.S. Computer Science · University of Florida · Aug 2023 – Aug 2025
-
-## Later (not on the page yet)
-NCCL PR once merged · CVS full-time role once accepted · compiler pipeline as a third project
+M.Eng, Computer Engineering · University of Florida · Aug 2025 to Dec 2026
+B.S. Computer Science · University of Florida · Aug 2023 to Aug 2025

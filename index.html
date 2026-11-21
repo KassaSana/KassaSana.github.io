@@ -4,232 +4,315 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kassahun Sanayew</title>
-<meta name="description" content="Kassahun Sanayew: software engineer and M.Eng student at UF. Storage engines, real-time data systems, and merged contributions to DuckDB, Apache DataFusion, and NVIDIA CCCL.">
+<meta name="description" content="Kassahun Sanayew: software engineer and M.Eng student at UF. Storage engines, real-time data systems, and merged contributions to NVIDIA stdexec and CCCL, DuckDB, and Apache DataFusion.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kassahun Sanayew, Software Engineer">
-<meta property="og:description" content="Software engineer and M.Eng student at UF. Storage engines, real-time data systems, and merged contributions to DuckDB, Apache DataFusion, and NVIDIA CCCL.">
+<meta property="og:description" content="Software engineer and M.Eng student at UF. Storage engines, real-time data systems, and merged contributions to NVIDIA stdexec and CCCL, DuckDB, and Apache DataFusion.">
 <meta property="og:url" content="https://kassasana.github.io/">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23252b30'/%3E%3Ctext x='50%25' y='58%25' font-family='JetBrains Mono,monospace' font-size='62' font-weight='700' text-anchor='middle' dominant-baseline='middle' fill='%2386c5a8'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='2' y='4' width='12' height='9' fill='%235fb0ff'/%3E%3Crect x='3' y='2' width='10' height='3' fill='%235fb0ff'/%3E%3Crect x='5' y='6' width='2' height='3' fill='%232b3a67'/%3E%3Crect x='10' y='6' width='2' height='3' fill='%232b3a67'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Pixelify+Sans:wght@500;700&display=swap">
 <style>
   :root {
-    --bg: #fafaf9;
-    --surface: #ffffff;
-    --fg: #18181b;
-    --fg-2: #3f3f46;
-    --muted: #71717a;
-    --line: #e7e5e4;
-    --accent: #0f766e;
-    --accent-soft: #ccfbf1;
-    --accent-ink: #115e59;
-    --chip: #f4f4f5;
-    --shadow: 0 1px 2px rgb(0 0 0 / .04), 0 4px 16px rgb(0 0 0 / .05);
-    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    --bg: #fffdf7;
+    --text: #3b2616;
+    --text-2: #5d4632;
+    --muted: #7a624a;
+    --rule: #eadcb8;
+    --link: #b5560f;
+    --link-hover: #8a3f08;
+    --code-bg: #f6ecd0;
+    --sky-top: #8fd3ff;
+    --sky-bottom: #fffdf7;
+    --cloud: #ffffff;
+    --gold: #ffd23f;
+    --gold-top: #ffe88a;
+    --wood: #5a3d2b;
+    --wood-dark: #3b2616;
+    --green: #5fbf3f;
+    --green-dark: #3d8f26;
+    --track: #fff;
+    --body: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+    --pixel: "Pixelify Sans", "Trebuchet MS", system-ui, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0e1113;
-      --surface: #161a1d;
-      --fg: #ececec;
-      --fg-2: #c4c4c8;
-      --muted: #8b8f95;
-      --line: #262b30;
-      --accent: #5eead4;
-      --accent-soft: #123a36;
-      --accent-ink: #99f6e4;
-      --chip: #1f2428;
-      --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 6px 20px rgb(0 0 0 / .25);
+      --bg: #151a3f;
+      --text: #f3eedd;
+      --text-2: #d6cfba;
+      --muted: #a79f8a;
+      --rule: #2f3873;
+      --link: #ffb04d;
+      --link-hover: #ffd08a;
+      --code-bg: #232b5e;
+      --sky-top: #232c6b;
+      --sky-bottom: #151a3f;
+      --cloud: #6b76c4;
+      --track: #232b5e;
     }
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--fg);
-    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  main { max-width: 46rem; margin: 0 auto; padding: 4rem 1rem 4rem; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  code, .mono { font-family: var(--mono); }
-  code { font-size: .86em; overflow-wrap: anywhere; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 500 1.02rem/1.65 var(--body); -webkit-font-smoothing: antialiased; }
+  a { color: var(--link); font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { color: var(--link-hover); }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+  code { font-family: var(--mono); font-size: .85em; background: var(--code-bg); padding: .05em .3em; border-radius: 4px; overflow-wrap: anywhere; }
+  p { margin: 0; }
 
-  /* header */
-  .eyebrow { font-family: var(--mono); font-size: .8rem; color: var(--accent); margin: 0 0 .75rem; }
-  h1 { font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 .75rem; }
-  .summary { font-size: 1.1rem; color: var(--fg-2); margin: 0 0 1.5rem; max-width: 38rem; }
-  .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-  .links a {
-    display: inline-flex; align-items: center; gap: .45rem;
-    padding: .45rem .85rem; border: 1px solid var(--line); border-radius: 999px;
-    background: var(--surface); color: var(--fg); font-size: .9rem; font-weight: 500;
-    transition: border-color .15s, color .15s;
+  /* header: sky band with two faint clouds */
+  .top { position: relative; overflow: hidden; background: linear-gradient(var(--sky-top), var(--sky-bottom)); }
+  .cloud { position: absolute; width: 90px; height: 26px; background: var(--cloud); border-radius: 30px; opacity: .8;
+    box-shadow: 26px -12px 0 -2px var(--cloud), 52px -4px 0 -5px var(--cloud); }
+  .c1 { top: 22%; left: 6%; }
+  .c2 { top: 14%; right: 8%; transform: scale(1.25); }
+  .wrap { position: relative; max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  .masthead { padding-top: 3.5rem; padding-bottom: 3rem; }
+  .namerow { display: flex; align-items: center; gap: 1rem; margin-bottom: .75rem; }
+  .mage { width: 3.5rem; height: 3.5rem; flex: none; image-rendering: pixelated; }
+  h1 { font: 700 clamp(1.9rem, 6vw, 2.7rem)/1.05 var(--pixel); margin: 0; color: var(--wood-dark); }
+  @media (prefers-color-scheme: dark) { h1 { color: #fff3d0; } }
+  .summary { max-width: 34rem; font-size: 1.1rem; font-weight: 600; color: var(--text-2); }
+  .buttons { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1.4rem; }
+  .btn {
+    display: inline-block; padding: .4rem .95rem .45rem; text-decoration: none;
+    font: 700 .98rem/1.2 var(--body); color: var(--wood-dark);
+    background: linear-gradient(var(--gold-top), var(--gold)); border: 3px solid var(--wood); border-radius: 10px;
+    box-shadow: 0 4px 0 var(--wood-dark);
+    transition: transform .08s, box-shadow .08s;
   }
-  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-  .links a.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-  .links a.primary:hover { opacity: .9; color: var(--bg); }
-  .links svg { width: 16px; height: 16px; flex: none; }
+  .btn:hover { color: var(--wood-dark); transform: translateY(2px); box-shadow: 0 2px 0 var(--wood-dark); }
+  .btn:active { transform: translateY(4px); box-shadow: 0 0 0 var(--wood-dark); }
+  .where { margin-left: .5rem; font-weight: 700; color: var(--text-2); }
 
   /* sections */
-  section { margin-top: 3.5rem; }
-  h2 {
-    display: flex; align-items: center; gap: .75rem;
-    font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
-    color: var(--muted); margin: 0 0 1.25rem;
+  section { padding: 2.5rem 0 .5rem; }
+  h2 { margin: 0 0 1.25rem; font: 800 1.45rem/1.2 var(--body); letter-spacing: -.01em; }
+  .entry { padding: 1.3rem 0; border-top: 1px solid var(--rule); }
+  .entry:first-of-type { border-top: 0; padding-top: 0; }
+  h3 { margin: 0 0 .2rem; font: 800 1.1rem/1.35 var(--body); }
+  .entry p, .entry li { color: var(--text-2); }
+  .entry p + p { margin-top: .55rem; }
+  .meta { font-size: .92rem; color: var(--muted); margin-bottom: .45rem; }
+  .refs a { margin-right: .8rem; }
+  .entry ul { margin: .4rem 0 0; padding-left: 1.15rem; }
+  .entry li { margin-bottom: .45rem; }
+  .entry li::marker { color: var(--link); }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; }
+  .when { font: 500 .92rem/1.3 var(--pixel); color: var(--muted); white-space: nowrap; }
+  .done h3 { padding-left: 1.7rem; position: relative; }
+  .done h3::before {
+    content: "\2713"; position: absolute; left: 0; top: .12rem; width: 1.2rem; height: 1.2rem;
+    display: grid; place-items: center; font: 800 .75rem/1 var(--body); color: var(--wood-dark);
+    background: var(--gold); border: 2px solid var(--wood); border-radius: 50%;
   }
-  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-  h2::before { content: ""; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); }
+  .progress { margin-top: .8rem; max-width: 24rem; }
+  .track { height: .8rem; background: var(--track); border: 2px solid var(--wood); border-radius: 999px; overflow: hidden; }
+  .track span { display: block; height: 100%; background: linear-gradient(#8be66a, var(--green-dark)); }
+  .progress p { margin-top: .3rem; font-size: .9rem; color: var(--muted); }
 
-  /* experience */
-  .role { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0 1.5rem; padding: 0 0 1.75rem; }
-  .role:last-child { padding-bottom: 0; }
-  .when { font-family: var(--mono); font-size: .8rem; color: var(--muted); padding-top: .2rem; line-height: 1.5; }
-  .role h3 { font-size: 1.05rem; margin: 0; }
-  .title { color: var(--fg-2); font-size: .92rem; margin: 0 0 .5rem; }
-  .role ul { margin: 0; padding-left: 1.1rem; color: var(--fg-2); }
-  .role li { margin: 0 0 .3rem; }
-  .role li::marker { color: var(--accent); }
+  .skills { display: grid; grid-template-columns: max-content 1fr; gap: .45rem 1.5rem; margin: 0; }
+  .skills dt { font-weight: 800; }
+  .skills dd { margin: 0; color: var(--text-2); }
 
-  /* open source */
-  .prs { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); overflow: hidden; }
-  .prs li + li { border-top: 1px solid var(--line); }
-  .prs a { display: flex; align-items: baseline; gap: .85rem; padding: .8rem 1rem; color: var(--fg-2); transition: background .15s; }
-  .prs a:hover { background: var(--chip); text-decoration: none; }
-  .repo {
-    flex: none; width: 8.5rem; font-family: var(--mono); font-size: .78rem; font-weight: 600;
-    color: var(--accent-ink);
-  }
-  .repo span { color: var(--muted); font-weight: 400; }
-  .prs .desc { flex: 1; font-size: .93rem; }
-
-  /* projects */
-  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .card {
-    display: flex; flex-direction: column;
-    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-    padding: 1.25rem; box-shadow: var(--shadow);
-    transition: border-color .15s, transform .15s;
-  }
-  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .card h3 { font-size: 1.15rem; margin: 0 0 .1rem; }
-  .card h3 a { color: var(--fg); }
-  .card h3 a::after { content: " \2197"; color: var(--accent); font-weight: 400; }
-  .card .stack { font-family: var(--mono); font-size: .78rem; color: var(--muted); margin: 0 0 .75rem; }
-  .card p { margin: 0 0 1rem; color: var(--fg-2); font-size: .95rem; }
-  .chips { list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
-  .chips li { font-family: var(--mono); font-size: .72rem; padding: .2rem .55rem; border-radius: 6px; background: var(--chip); color: var(--fg-2); }
-  .chips li.metric { background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
-
-  /* education */
-  .edu { display: grid; gap: .75rem; }
-  .degree { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0 1.5rem; }
-  .degree strong { font-weight: 600; }
-  .degree .school { color: var(--muted); }
-
-  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
+  /* footer: a strip of grass and one slime */
+  .ground { position: relative; margin-top: 3.5rem; }
+  .ground .grass { height: .9rem; background: var(--green); border-top: 3px solid var(--wood); border-bottom: 3px solid var(--green-dark); }
+  .ground .dirt { padding: 1rem 1.25rem 1.2rem; background: #8a5a35; text-align: center; font-size: .9rem; color: #fff3d0; }
+  .slime { position: absolute; right: 12%; top: -1.9rem; width: 2.4rem; height: 1.9rem; image-rendering: pixelated; }
+  .slime svg { width: 100%; height: 100%; display: block; }
 
   @media (max-width: 640px) {
-    main { padding-top: 2.5rem; }
-    .role, .degree { grid-template-columns: 1fr; }
-    .when { padding: 0 0 .15rem; }
-    .projects { grid-template-columns: 1fr; }
-    .prs a { flex-direction: column; gap: .15rem; }
-    .repo { width: auto; }
+    .masthead { padding-top: 2.25rem; padding-bottom: 2.25rem; }
+    .mage { width: 3rem; height: 3rem; }
+    .skills { grid-template-columns: 1fr; gap: 0; }
+    .skills dd { margin-bottom: .6rem; }
+    .where { flex-basis: 100%; margin: .3rem 0 0; }
   }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <p class="eyebrow">Gainesville, FL</p>
-    <h1>Kassahun Sanayew</h1>
+<header class="top">
+  <i class="cloud c1" aria-hidden="true"></i><i class="cloud c2" aria-hidden="true"></i>
+  <div class="wrap masthead">
+    <div class="namerow">
+      <svg id="mage" class="mage" viewBox="0 0 16 16" role="img" aria-label="Pixel art wizard"></svg>
+      <h1>Kassahun Sanayew</h1>
+    </div>
     <p class="summary">Software engineer and M.Eng student at UF. I build storage engines and real-time data systems, and I contribute to open-source database and CUDA libraries.</p>
-    <ul class="links">
-      <li><a class="primary" href="resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>Resume</a></li>
-      <li><a href="https://github.com/KassaSana"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/kassahun-sanayew-a39164223/"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>LinkedIn</a></li>
-      <li><a href="mailto:k.sanayew@ufl.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>k.sanayew@ufl.edu</a></li>
-    </ul>
-  </header>
+    <div class="buttons">
+      <a class="btn" href="https://github.com/KassaSana">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/kassahun-sanayew-a39164223/">LinkedIn</a>
+      <a class="btn" href="mailto:k.sanayew@ufl.edu">Email</a>
+      <span class="where">Gainesville, FL</span>
+    </div>
+  </div>
+</header>
 
-  <section>
-    <h2>Experience</h2>
-    <div class="role">
-      <div class="when">May 2026 – now</div>
-      <div>
-        <h3>CVS Health</h3>
-        <p class="title">Software Engineer Co-op (Aug 2026 – present) · Intern (May – Aug 2026)</p>
-        <ul>
-          <li>Migrating XQuery extracts to Java 21 and MongoDB in Aetna’s bulk extract framework.</li>
-          <li>Built a catalog chatbot over 8,000+ applications and APIs, and moved its retrieval from semantic-only to hybrid (BM25 + reciprocal rank fusion).</li>
-        </ul>
+<main class="wrap">
+  <section aria-labelledby="h-oss">
+    <h2 id="h-oss">Open source</h2>
+    <article class="entry done">
+      <h3>NVIDIA stdexec</h3>
+      <p>Diagnosed an MSVC miscompilation in the C++26 <code>std::execution</code> reference implementation. <code>[[msvc::no_unique_address]]</code> produced a wrong object layout that overran a stack temporary and corrupted lambda captures. I reproduced it with AddressSanitizer, fixed it and a second MSVC-only test failure with the same cause, added a regression test, and reported the bug to Microsoft.</p>
+      <p class="refs"><a href="https://github.com/NVIDIA/stdexec/pull/2383">#2383</a> merged</p>
+    </article>
+    <article class="entry done">
+      <h3>NVIDIA CCCL</h3>
+      <p>Implemented IEEE 754 binary128 math functions for CUDA's standard library. Each function picks at compile time between host compiler builtins, Blackwell GPU intrinsics, and a portable fallback that works on the exponent and mantissa bits directly. Results match libquadmath bit for bit on about 8 million inputs across all four rounding modes, including subnormals, signed zeros, and the exponent boundaries where naive rounding loses precision. I also fixed the docs build.</p>
+      <div class="progress">
+        <div class="track" role="img" aria-label="10 of 17 float128 functions merged"><span style="width:58.8%"></span></div>
+        <p>10 functions merged, 7 more in review</p>
       </div>
-    </div>
-    <div class="role">
-      <div class="when">May – Aug 2024</div>
-      <div>
-        <h3>Amazon</h3>
-        <p class="title">Software Development Engineer Intern</p>
-        <ul>
-          <li>Built two REST APIs in the LifecyclePromotion service, plus a generator that parses promotion-graph conditions into ASTs and synthesizes minimal satisfying payloads.</li>
-          <li>Cut test-payload prep from 10–20 minutes to seconds; wired AWS AppConfig for live rule updates.</li>
-        </ul>
-      </div>
-    </div>
+      <p class="refs" style="margin-top:.7rem">
+        <a href="https://github.com/NVIDIA/cccl/pull/12253">#12253</a>
+        <a href="https://github.com/NVIDIA/cccl/pull/12308">#12308</a>
+        <a href="https://github.com/NVIDIA/cccl/pull/12398">#12398</a>
+        <a href="https://github.com/NVIDIA/cccl/pull/12307">#12307</a>
+      </p>
+    </article>
+    <article class="entry done">
+      <h3>DuckDB</h3>
+      <p>Fixed DISTINCT aggregates so they share a branch only with an aggregate that has a matching ORDER BY.</p>
+      <p class="refs"><a href="https://github.com/duckdb/duckdb/pull/27852">#27852</a> merged</p>
+    </article>
+    <article class="entry done">
+      <h3>Apache DataFusion</h3>
+      <p>Validated <code>execution.time_zone</code> when it is set, and made the CLI respect <code>sql_parser.recursion_limit</code> when parsing and validating input.</p>
+      <p class="refs">
+        <a href="https://github.com/apache/datafusion/pull/25788">#25788</a>
+        <a href="https://github.com/apache/datafusion/pull/25807">#25807</a>
+      </p>
+    </article>
   </section>
 
-  <section>
-    <h2>Open source · merged</h2>
-    <ul class="prs">
-      <li><a href="https://github.com/NVIDIA/cccl/pull/12253"><span class="repo">NVIDIA/cccl <span>#12253</span></span><span class="desc">Enable <code>__float128</code> in <code>cuda::std::ceil</code>, <code>floor</code>, <code>trunc</code>, <code>round</code></span></a></li>
-      <li><a href="https://github.com/NVIDIA/cccl/pull/12307"><span class="repo">NVIDIA/cccl <span>#12307</span></span><span class="desc">Unpin breathe now that 5.1.0 fixes template specialization names</span></a></li>
-      <li><a href="https://github.com/duckdb/duckdb/pull/27852"><span class="repo">duckdb <span>#27852</span></span><span class="desc">DISTINCT aggregates share a branch only with a matching ORDER BY</span></a></li>
-      <li><a href="https://github.com/apache/datafusion/pull/25807"><span class="repo">datafusion <span>#25807</span></span><span class="desc">CLI respects <code>sql_parser.recursion_limit</code> when parsing input</span></a></li>
-      <li><a href="https://github.com/apache/datafusion/pull/25788"><span class="repo">datafusion <span>#25788</span></span><span class="desc">Validate <code>execution.time_zone</code> at <code>SET</code> time</span></a></li>
-    </ul>
+  <section aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <article class="entry">
+      <div class="head"><h3>CVS Health, Software Engineer Co-op</h3><span class="when">Aug 2026 to present</span></div>
+      <p class="meta">Java, Spring Boot, MongoDB, AWS</p>
+      <ul>
+        <li>Migrated two legacy MarkLogic XQuery batch extracts to Java 21 plugins on Aetna's MongoDB bulk extract framework, moving all filtering into aggregation pipelines. The PlanDocs extract now runs hourly instead of daily.</li>
+        <li>Migrated a Medicare benefits egress to a Spring Boot 4 XML REST microservice on AWS ECS. A Resilience4j circuit breaker and retry make database outages return 503 instead of a misleading 404.</li>
+        <li>Built a Spring Boot service with two JSON POST APIs for employee and clinical license data. Each request resolves in one batched MongoDB <code>$in</code> query, secured with JWT validation and IAM-based database authentication.</li>
+      </ul>
+    </article>
+    <article class="entry">
+      <div class="head"><h3>CVS Health, Software Engineer Intern</h3><span class="when">May to Aug 2026</span></div>
+      <p class="meta">Python, FastAPI, Azure OpenAI, MongoDB</p>
+      <ul>
+        <li>Built a chatbot backend over a catalog of 3,300+ APIs. Regex routing sends each question to one of 13 intents and a fixed query handler, so Azure OpenAI only writes answers from retrieved data.</li>
+        <li>Built a validator that splits 200+ page HealthRules Payer release notes by ticket and maps each change to the services it affects. Hybrid retrieval raised exact-ticket accuracy from 62% to 100%.</li>
+      </ul>
+    </article>
+    <article class="entry">
+      <div class="head"><h3>Amazon, Software Development Engineer Intern</h3><span class="when">May to Aug 2024</span></div>
+      <p class="meta">Java, DynamoDB, AWS AppConfig</p>
+      <ul>
+        <li>Built two Java REST APIs that read a promotion's rule graph from DynamoDB and generate the simulated customer actions to test it, saving an estimated 1 to 2 hours per test.</li>
+        <li>Generated test cases by walking every start-to-reward path, giving one passing case per path and one failing case per condition.</li>
+      </ul>
+    </article>
   </section>
 
-  <section>
-    <h2>Projects</h2>
-    <div class="projects">
-      <article class="card">
-        <h3><a href="https://github.com/KassaSana/durablekv">durablekv</a></h3>
-        <p class="stack">C++20 · POSIX · no dependencies</p>
-        <p>A crash-safe LSM-tree key-value store with a write-ahead log, SSTables, leveled compaction, and Bloom filters. Once a write returns OK, it survives kill -9.</p>
-        <!-- TODO(kassa): hardest-decision sentence -->
-        <ul class="chips">
-          <li class="metric">Bloom: 41K → 2.26M miss lookups/s</li>
-          <li>kill -9 recovery tests</li>
-          <li>CRC32C everywhere</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3><a href="https://github.com/KassaSana/ArbSync">ArbSync</a></h3>
-        <p class="stack">Python asyncio · SQLite · React/TS</p>
-        <p>Live L2 order books for Gemini, Coinbase, and Binance with cross-exchange arbitrage detection, SQLite persistence, and a React dashboard.</p>
-        <!-- TODO(kassa): hardest-decision sentence -->
-        <ul class="chips">
-          <li class="metric">3 exchanges, live</li>
-          <li>property-based tests</li>
-          <li>replay regression</li>
-        </ul>
-      </article>
-    </div>
+  <section aria-labelledby="h-proj">
+    <h2 id="h-proj">Projects</h2>
+    <article class="entry">
+      <h3><a href="https://github.com/KassaSana/Snapback">Snapback</a></h3>
+      <p class="meta">C++, React, TypeScript, SQLite</p>
+      <p>A cross-platform desktop app that detects focus drift in real time from operating system input hooks. Input events pass through a wait-free single-producer, single-consumer ring buffer at about 30 ns per push, stress-tested under ThreadSanitizer. Removing heap allocation from the hot path cut contended 99th percentile read latency about 6,700 times, from 5.3 ms to 0.79 µs.</p>
+    </article>
+    <article class="entry">
+      <h3><a href="https://github.com/KassaSana/durablekv">durablekv</a></h3>
+      <p class="meta">C++20, POSIX, no dependencies</p>
+      <p>A crash-safe LSM-tree key-value store with a write-ahead log, SSTables, leveled compaction, and Bloom filters. Once a write returns OK, it survives <code>kill -9</code>, and the recovery tests kill the process to prove it.</p>
+    </article>
+    <article class="entry">
+      <h3><a href="https://github.com/KassaSana/ArbSync">ArbSync</a></h3>
+      <p class="meta">Python asyncio, SQLite, React and TypeScript</p>
+      <p>Live order books for Gemini, Coinbase, and Binance with cross-exchange arbitrage detection, SQLite persistence, and a React dashboard. Property-based tests and a replay regression suite cover the order book logic.</p>
+    </article>
   </section>
 
-  <section>
-    <h2>Education</h2>
-    <div class="edu">
-      <div class="degree"><div class="when">Aug 2025 – Dec 2026</div><div><strong>Master of Engineering, Computer Engineering</strong> <span class="school">· University of Florida</span></div></div>
-      <div class="degree"><div class="when">Aug 2023 – Aug 2025</div><div><strong>B.S. Computer Science</strong> <span class="school">· University of Florida</span></div></div>
-    </div>
+  <section aria-labelledby="h-skills">
+    <h2 id="h-skills">Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>Java, Python, C++, TypeScript, JavaScript, SQL</dd>
+      <dt>Frameworks</dt><dd>Spring Boot, FastAPI, React, JUnit, Pytest, Maven</dd>
+      <dt>Cloud and data</dt><dd>AWS, Azure, Google Cloud, MongoDB, DynamoDB, MarkLogic, SQLite</dd>
+      <dt>Tools</dt><dd>Git, GitHub Actions, CI/CD, Docker, Linux, Claude Code</dd>
+    </dl>
   </section>
 
-  <footer>Hand-written HTML and CSS, served from GitHub Pages.</footer>
+  <section aria-labelledby="h-edu">
+    <h2 id="h-edu">Education</h2>
+    <article class="entry">
+      <div class="head"><h3>University of Florida, M.Eng. Computer Engineering</h3><span class="when">Aug 2025 to Dec 2026</span></div>
+    </article>
+    <article class="entry">
+      <div class="head"><h3>University of Florida, B.S. Computer Science</h3><span class="when">Aug 2023 to Aug 2025</span></div>
+    </article>
+  </section>
 </main>
+
+<footer class="ground">
+  <div class="slime" aria-hidden="true"><svg id="slime" viewBox="0 0 16 10"></svg></div>
+  <div class="grass"></div>
+  <div class="dirt">Hand-written HTML and CSS, served from GitHub Pages.</div>
+</footer>
+
+<script>
+  // The two pixel images are drawn from small text maps, so the site stays one file with no images.
+  function sprite(el, rows, palette) {
+    var ns = "http://www.w3.org/2000/svg";
+    el.setAttribute("shape-rendering", "crispEdges");
+    rows.forEach(function (row, y) {
+      for (var x = 0; x < row.length; x++) {
+        var color = palette[row[x]];
+        if (!color) continue;
+        var r = document.createElementNS(ns, "rect");
+        r.setAttribute("x", x); r.setAttribute("y", y);
+        r.setAttribute("width", 1); r.setAttribute("height", 1);
+        r.setAttribute("fill", color);
+        el.appendChild(r);
+      }
+    });
+  }
+  sprite(document.getElementById("mage"), [
+    "......kk........",
+    ".....khhk.......",
+    "....khhHhk......",
+    "...khhhhhhk.....",
+    "..khhhHhhhhk....",
+    ".kkkkkkkkkkkkkk.",
+    "...kyyyyyyyyk...",
+    "....kssssssk....",
+    "....ksessesk....",
+    "....kssssssk....",
+    "....kssssssk....",
+    "...krrrrrrrrk...",
+    "..krrRrrrrRrrk..",
+    "..krrrrrrrrrrk..",
+    "..kyrrrrrrrryk..",
+    "..kkkkkkkkkkkk.."
+  ], { k: "#3b2616", h: "#3a5bd9", H: "#7b97ff", y: "#ffd23f", s: "#ffd9b0", e: "#3b2616", r: "#7a4bd1", R: "#a67bff" });
+  sprite(document.getElementById("slime"), [
+    "......kkkk......",
+    "....kkbbbbkk....",
+    "...kbbBbbbbbk...",
+    "..kbbbbbbbbbbk..",
+    "..kbbebbbbebbk..",
+    "..kbbebbbbebbk..",
+    ".kbbbbbbeebbbbk.",
+    ".kbbbbbbbbbbbbk.",
+    ".kkbbbbbbbbbbkk.",
+    "..kkkkkkkkkkkk.."
+  ], { k: "#2b3a67", b: "#5fb0ff", B: "#b5deff", e: "#2b3a67" });
+</script>
 </body>
 </html>
