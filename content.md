@@ -15,7 +15,7 @@ Theme: a normal portfolio with a light MapleStory and Wizard101 touch. Plain sec
 ## Open source (merged)
 
 - NVIDIA stdexec #2383: MSVC miscompilation of `[[msvc::no_unique_address]]`, fixed, regression test added, reported to Microsoft
-- NVIDIA CCCL #12253, #12308, #12398: `__float128` in ten `cuda::std` functions; bit-exact against libquadmath on about 8 million inputs; seven more in review. Docs fix #12307
+- NVIDIA CCCL #12253, #12308, #12398, #12567: `__float128` in eleven `cuda::std` functions; bit-exact against libquadmath on about 8 million inputs; nine more in review. Docs fix #12307
 - DuckDB #27852: DISTINCT aggregates share a branch only with a matching ORDER BY
 - DataFusion #25788, #25807: validate `execution.time_zone` at `SET` time; CLI respects `sql_parser.recursion_limit`
 

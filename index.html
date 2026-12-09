@@ -166,13 +166,14 @@
       <h3>NVIDIA CCCL</h3>
       <p>Implemented IEEE 754 binary128 math functions for CUDA's standard library. Each function picks at compile time between host compiler builtins, Blackwell GPU intrinsics, and a portable fallback that works on the exponent and mantissa bits directly. Results match libquadmath bit for bit on about 8 million inputs across all four rounding modes, including subnormals, signed zeros, and the exponent boundaries where naive rounding loses precision. I also fixed the docs build.</p>
       <div class="progress">
-        <div class="track" role="img" aria-label="10 of 17 float128 functions merged"><span style="width:58.8%"></span></div>
-        <p>10 functions merged, 7 more in review</p>
+        <div class="track" role="img" aria-label="11 of 20 float128 functions merged"><span style="width:55%"></span></div>
+        <p>11 functions merged, 9 more in review</p>
       </div>
       <p class="refs" style="margin-top:.7rem">
         <a href="https://github.com/NVIDIA/cccl/pull/12253">#12253</a>
         <a href="https://github.com/NVIDIA/cccl/pull/12308">#12308</a>
         <a href="https://github.com/NVIDIA/cccl/pull/12398">#12398</a>
+        <a href="https://github.com/NVIDIA/cccl/pull/12567">#12567</a>
         <a href="https://github.com/NVIDIA/cccl/pull/12307">#12307</a>
       </p>
     </article>
