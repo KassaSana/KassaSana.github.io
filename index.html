@@ -227,7 +227,7 @@
     <article class="entry">
       <h3><a href="https://github.com/KassaSana/Snapback">Snapback</a></h3>
       <p class="meta">C++, React, TypeScript, SQLite</p>
-      <p>A cross-platform desktop app that detects focus drift in real time from operating system input hooks. Input events pass through a wait-free single-producer, single-consumer ring buffer at about 30 ns per push, stress-tested under ThreadSanitizer. Removing heap allocation from the hot path cut contended 99th percentile read latency about 6,700 times, from 5.3 ms to 0.79 µs.</p>
+      <p>A cross-platform desktop app that detects focus drift in real time from operating system input hooks. Input events pass through a wait-free single-producer, single-consumer ring buffer at about 30 ns per push, stress-tested under ThreadSanitizer. UI reads use a published snapshot instead of waiting on the engine lock. In a worst-case contention benchmark, that cut 99th percentile read latency from 5.3 ms to 0.79 µs.</p>
     </article>
     <article class="entry">
       <h3><a href="https://github.com/KassaSana/durablekv">durablekv</a></h3>
@@ -237,7 +237,7 @@
     <article class="entry">
       <h3><a href="https://github.com/KassaSana/ArbSync">ArbSync</a></h3>
       <p class="meta">Python asyncio, SQLite, React and TypeScript</p>
-      <p>Live order books for Gemini, Coinbase, and Binance with cross-exchange arbitrage detection, SQLite persistence, and a React dashboard. Property-based tests and a replay regression suite cover the order book logic.</p>
+      <p>Live order books for Gemini, Coinbase, and Binance.US with cross-exchange arbitrage detection, SQLite persistence, and a React dashboard. Property-based tests and a replay regression suite cover the order book logic.</p>
     </article>
   </section>
 
@@ -247,7 +247,7 @@
       <dt>Languages</dt><dd>Java, Python, C++, TypeScript, JavaScript, SQL</dd>
       <dt>Frameworks</dt><dd>Spring Boot, FastAPI, React, JUnit, Pytest, Maven</dd>
       <dt>Cloud and data</dt><dd>AWS, Azure, Google Cloud, MongoDB, DynamoDB, MarkLogic, SQLite</dd>
-      <dt>Tools</dt><dd>Git, GitHub Actions, CI/CD, Docker, Linux, Claude Code</dd>
+      <dt>Tools</dt><dd>Git, GitHub Actions, CI/CD, Docker, Linux</dd>
     </dl>
   </section>
 

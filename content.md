@@ -27,9 +27,9 @@ Theme: a normal portfolio with a light MapleStory and Wizard101 touch. Plain sec
 
 ## Projects
 
-- Snapback (C++, React, TypeScript, SQLite): wait-free SPSC ring buffer, about 30 ns per push; p99 read latency 5.3 ms to 0.79 µs (about 6,700x)
+- Snapback (C++, React, TypeScript, SQLite): wait-free SPSC ring buffer, about 30 ns per push; UI reads use a published snapshot instead of the engine lock, p99 read latency 5.3 ms to 0.79 µs in a worst-case contention benchmark
 - durablekv (C++20, POSIX): crash-safe LSM-tree KV store, kill -9 recovery tests
-- ArbSync (Python asyncio, SQLite, React/TS): live order books for Gemini, Coinbase, Binance with arbitrage detection
+- ArbSync (Python asyncio, SQLite, React/TS): live order books for Gemini, Coinbase, Binance.US with arbitrage detection
 
 Do not add: the old "p99 27µs" (from a retired benchmark) or a coverage % (not verified).
 
